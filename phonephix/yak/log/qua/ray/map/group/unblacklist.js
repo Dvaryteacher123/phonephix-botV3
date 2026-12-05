@@ -1,0 +1,3 @@
+"use strict";const o=require("../../../../../../../utils/groupKit");module.exports=o({name:"unblacklist",emoji:"\u2705",aliases:["unban","removeblacklist"],description:"\u2705 Remove a number from the blacklist",usage:"unblacklist 2557xxxxxxxx",admin:!0,cooldown:4,async run({store:a,args:n,reply:e,prefix:l}){const t=String(n[0]||"").replace(/\D/g,"");if(t.length<7)return e(`\u274C Type the number \u2705
+
+Example: ${l}unblacklist 255712345678`);const{gs:i,save:r}=await a(),s=Array.isArray(i.blacklist)?i.blacklist:[];return s.includes(t)?(i.blacklist=s.filter(c=>c!==t),await r(),e(`\u2705 +${t} was removed from the blacklist.`)):e("\u274C That number is not on the blacklist \u{1F50D}")}});

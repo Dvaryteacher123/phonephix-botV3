@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"countdown",category:"utility",aliases:["daysuntil"],description:"Count days until a date (YYYY-MM-DD)",usage:".countdown 2027-01-01",ownerOnly:!1,cooldown:3,async execute(a){const{sock:o,from:i,msg:c,args:n}=a,t=u=>o.sendMessage(i,{text:u},{quoted:c}),s=new Date(n?.[0]);if(!n?.[0]||isNaN(s.getTime()))return t("\u274C Usage: .countdown YYYY-MM-DD");const d=new Date,r=s.getTime()-d.getTime(),e=Math.ceil(r/(1e3*60*60*24));return e<0?t(`\u{1F4C5} That date was ${Math.abs(e)} day(s) ago.`):t(e===0?"\u{1F4C5} That date is today!":`\u{1F4C5} *COUNTDOWN*
+
+${e} day(s) until ${n[0]}.`)}};

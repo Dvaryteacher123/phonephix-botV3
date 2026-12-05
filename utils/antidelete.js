@@ -1,0 +1,7 @@
+"use strict";const E=Number(process.env.ANTIDELETE_CACHE)||5e3,M=(Number(process.env.ANTIDELETE_HOURS)||6)*3600*1e3,t=new Map,m=0;function T(e){return String(e||"").split(":")[0].split("@")[0]+"@"+String(e||"").split("@")[1]}function u(e,n){const r=e?.key?.id;if(!(!r||!e.message)&&!(e.message.protocolMessage||e.message.reactionMessage)&&(t.set(r,{from:n,msg:e,at:Date.now()}),t.size>E)){const f=t.keys().next().value;t.delete(f)}}function h(){const e=Date.now();for(const[n,r]of t)e-r.at>M&&t.delete(n)}function w(e){return e?.conversation||e?.extendedTextMessage?.text||e?.imageMessage?.caption||e?.videoMessage?.caption||e?.documentMessage?.caption||""}async function y({sock:e,msg:n,from:r,isGroup:f,senderJid:S,enabled:d,mode:g}){if(!d||!e)return!1;const o=n?.message?.protocolMessage;if(o&&o.type===m&&o.key?.id){const s=t.get(o.key.id);if(!s||s.msg.key?.fromMe)return!1;const i=g==="chat"?s.from:T(e.user?.id);if(!i||i.startsWith("undefined"))return!1;const p=s.msg.pushName||String(s.msg.key?.participant||s.from).split("@")[0],l=String(s.from).endsWith("@g.us")?"group":"private chat",c=w(s.msg.message);try{await e.sendMessage(i,{text:`\u{1F5D1}\uFE0F *DELETED MESSAGE*
+
+\u{1F464} From: ${p}
+\u{1F4CD} Where: ${l}
+`+(c?`
+\u{1F4AC} ${c}`:`
+\u{1F4CE} Media below:`)}),c||await e.sendMessage(i,{forward:s.msg})}catch(a){console.error("[ANTIDELETE] send failed:",a&&a.message?a.message:a)}return t.delete(o.key.id),!0}return u(n,r),t.size%200===0&&h(),!1}module.exports={onMessage:y,remember:u,_cache:t};

@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"hextorgb",category:"utility",aliases:["hex2rgb"],description:"Convert a hex color code to RGB",usage:".hextorgb <#hex>",ownerOnly:!1,cooldown:5,async execute(t){const s=r=>t.sock.sendMessage(t.from,{text:String(r)},{quoted:t.msg});let e=String(t.args?.[0]||"").trim().replace("#","");if(e.length===3&&(e=e.split("").map(r=>r+r).join("")),!/^[0-9a-fA-F]{6}$/.test(e))return s(`\u274C Usage: ${t.prefix||"."}hextorgb <#RRGGBB>`);const o=parseInt(e.slice(0,2),16),n=parseInt(e.slice(2,4),16),a=parseInt(e.slice(4,6),16);return s(`\u{1F3A8} *HEX \u2192 RGB*
+
+#${e.toUpperCase()} \u2192 rgb(${o}, ${n}, ${a})`)}};

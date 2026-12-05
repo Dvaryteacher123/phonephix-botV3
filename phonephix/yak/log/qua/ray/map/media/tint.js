@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("tint",(i,t)=>i.tint(t[0]||"#ff8800"),{aliases:["colorize"],description:"Tint an image with a color",usage:"tint #ff0088"});

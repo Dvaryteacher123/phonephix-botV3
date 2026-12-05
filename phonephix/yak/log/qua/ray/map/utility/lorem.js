@@ -1,0 +1,3 @@
+"use strict";const i="lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat".split(" ");module.exports={name:"lorem",category:"utility",aliases:["loremipsum"],description:"Generate placeholder Lorem Ipsum text",usage:".lorem <word_count>",ownerOnly:!1,cooldown:3,async execute(n){const{sock:r,from:a,msg:l,args:c}=n,u=o=>r.sendMessage(a,{text:o},{quoted:l});let e=parseInt(c?.[0],10);(!e||e<1)&&(e=30),e>300&&(e=300);const t=[];for(let o=0;o<e;o++)t.push(i[o%i.length]);const s=t.join(" ");return u(`\u{1F4DD} *LOREM IPSUM*
+
+${s.charAt(0).toUpperCase()+s.slice(1)}.`)}};

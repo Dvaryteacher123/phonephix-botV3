@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"removevowels",category:"utility",aliases:[],description:"Remove all vowels from text",usage:".removevowels <text>",ownerOnly:!1,cooldown:3,async execute(t){const{sock:s,from:r,msg:a,args:l}=t,e=n=>s.sendMessage(r,{text:n},{quoted:a}),o=(l||[]).join(" ");return e(o?o.replace(/[aeiouAEIOU]/g,""):"\u274C Usage: .removevowels <text>")}};

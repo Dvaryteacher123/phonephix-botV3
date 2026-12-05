@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.videoFx("squarevideo",{vf:"crop='min(iw,ih)':'min(iw,ih)'"},{aliases:["vidsquare"],description:"Crop a video to a square"});

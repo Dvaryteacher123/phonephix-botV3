@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/cmdKit");module.exports=i({name:"jsonminify",category:"utility",aliases:[],description:"Minify JSON to one line",usage:"jsonminify <json>",needsInput:!0,lines:!0,run:({text:n})=>{let e;try{e=JSON.parse(n)}catch{throw new Error("Invalid JSON")}return"```"+JSON.stringify(e)+"```"}});

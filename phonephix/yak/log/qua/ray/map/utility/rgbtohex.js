@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"rgbtohex",category:"utility",aliases:["rgb2hex"],description:"Convert RGB values to a hex color code",usage:".rgbtohex <r> <g> <b>",ownerOnly:!1,cooldown:5,async execute(r){const a=e=>r.sock.sendMessage(r.from,{text:String(e)},{quoted:r.msg}),[o,s,t]=(r.args||[]).map(e=>parseInt(e,10));if([o,s,t].some(e=>Number.isNaN(e)||e<0||e>255))return a(`\u274C Usage: ${r.prefix||"."}rgbtohex <r 0-255> <g 0-255> <b 0-255>`);const n="#"+[o,s,t].map(e=>e.toString(16).padStart(2,"0")).join("").toUpperCase();return a(`\u{1F3A8} *RGB \u2192 HEX*
+
+rgb(${o}, ${s}, ${t}) \u2192 ${n}`)}};

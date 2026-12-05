@@ -1,0 +1,3 @@
+"use strict";const d=require("../../../../../../../utils/groupKit");module.exports=d({name:"delnote",emoji:"\u{1F5D1}\uFE0F",aliases:["removenote","deletenote"],description:"\u{1F5D1}\uFE0F Delete a saved group note",usage:"delnote <name>",admin:!0,cooldown:3,async run({store:o,args:a,reply:t,prefix:s}){const e=String(a[0]||"").toLowerCase().replace(/[^\w\-]/g,"");if(!e)return t(`\u274C Enter the note name \u{1F5D1}\uFE0F
+
+Example: ${s}delnote schedule`);const{gs:n,save:r}=await o();return!n.notes||!n.notes[e]?t(`\u274C Note *${e}* was not found \u{1F50D}`):(delete n.notes[e],await r(),t(`\u{1F5D1}\uFE0F Note *${e}* deleted \u2705`))}});

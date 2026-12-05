@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"syllablecount",category:"utility",aliases:["syllables"],description:"Roughly estimate the number of syllables in a word or phrase",usage:".syllablecount <text>",ownerOnly:!1,cooldown:5,async execute(e){const o=s=>e.sock.sendMessage(e.from,{text:String(s)},{quoted:e.msg}),t=String(e.args?.join(" ")||"").trim();if(!t)return o(`\u274C Usage: ${e.prefix||"."}syllablecount <text>`);const a=t.toLowerCase().split(/\s+/);let l=0;for(const s of a){const n=s.replace(/e$/,"").match(/[aeiouy]+/g);l+=n?n.length:1}return o(`\u{1F524} *ESTIMATED SYLLABLES*
+
+"${t}" \u2248 ${l}`)}};

@@ -1,0 +1,6 @@
+"use strict";const f=require("../../../../../../../utils/groupKit");module.exports=f({name:"kickcode",emoji:"\u{1F30D}",aliases:["removecode","kickcountry"],description:"\u{1F30D} Remove non-admin members whose number starts with a country code",usage:"kickcode <code> confirm",admin:!0,botAdmin:!0,cooldown:15,async run({sock:s,from:a,parts:u,args:c,isAdminPart:h,botNums:g,partId:i,phoneOf:l,num:w,reply:o,sleep:$,prefix:r}){const n=String(c[0]||"").replace(/\D/g,"");if(!n)return o(`\u274C Enter a country code \u{1F30D}
+
+Example: ${r}kickcode 212 confirm`);const t=u.filter(e=>!h(e)&&!g.includes(w(i(e)))&&l(e).startsWith(n));if(!t.length)return o(`\u2705 No non-admin members found with code *+${n}*.`);if(String(c[1]||"").toLowerCase()!=="confirm")return o(`\u26A0\uFE0F *${t.length}* member(s) with code *+${n}* would be removed.
+
+To continue, send:
+\u{1F449} *${r}kickcode ${n} confirm*`);await o(`\u{1F6AB} Removing *${t.length}* member(s) with code *+${n}*...`);let m=0;for(let e=0;e<t.length;e+=5){const d=t.slice(e,e+5).map(i);try{await s.groupParticipantsUpdate(a,d,"remove"),m+=d.length}catch{}await $(1500)}return o(`\u2705 Removed *${m}/${t.length}* member(s) with code *+${n}* \u{1F30D}`)}});

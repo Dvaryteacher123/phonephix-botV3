@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/groupKit");module.exports=i({name:"randommember",aliases:["randmember","mtuyeyote"],description:"\u{1F3B2} Pick a random member",async run({parts:e,partId:m,pick:o,num:s,reply:r}){if(!e.length)return r("\u274C No members.");const n=m(o(e));return r(`\u{1F3B2} The chosen one is: @${s(n)} \u{1F389}`,[n])}});

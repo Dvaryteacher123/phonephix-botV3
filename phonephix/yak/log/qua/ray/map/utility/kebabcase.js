@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"kebabcase",category:"utility",aliases:[],description:"Convert text to kebab-case",usage:".kebabcase <text>",ownerOnly:!1,cooldown:3,async execute(s){const{sock:a,from:o,msg:r,args:c}=s,e=n=>a.sendMessage(o,{text:n},{quoted:r}),t=(c||[]).join(" ");return e(t?t.toLowerCase().trim().replace(/\s+/g,"-"):"\u274C Usage: .kebabcase <text>")}};

@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"randomletter",category:"utility",aliases:[],description:"Get a random letter of the alphabet",usage:".randomletter",ownerOnly:!1,cooldown:3,async execute(t){const{sock:o,from:r,msg:s}=t,a=n=>o.sendMessage(r,{text:n},{quoted:s}),e="ABCDEFGHIJKLMNOPQRSTUVWXYZ";return a(`\u{1F524} ${e[Math.floor(Math.random()*e.length)]}`)}};

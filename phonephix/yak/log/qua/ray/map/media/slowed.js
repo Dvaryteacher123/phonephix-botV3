@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.audioFx("slowed","aresample=44100,asetrate=44100*0.85,aresample=44100",{aliases:[],description:"Slowed version of a song"});

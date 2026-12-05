@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"luckynumber",category:"fun",aliases:[],description:"Get your lucky number of the day",usage:".luckynumber",ownerOnly:!1,cooldown:3,async execute(e){const{sock:o,from:n,msg:s}=e,t=u=>o.sendMessage(n,{text:u},{quoted:s}),r=Math.floor(Math.random()*100)+1;return t(`\u{1F340} Your lucky number today is ${r}!`)}};

@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"repeat",category:"general",aliases:["say","echo"],description:"Repeat any text",usage:".repeat <text>",ownerOnly:!1,cooldown:3,async execute(e){const s=String(e.args?.join(" ")||"").trim();return s?e.sock.sendMessage(e.from,{text:s},{quoted:e.msg}):e.sock.sendMessage(e.from,{text:`\u274C Usage: ${e.prefix||"."}repeat <text>`},{quoted:e.msg})}};

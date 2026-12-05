@@ -1,0 +1,3 @@
+"use strict";const d=require("../../../../../../../utils/groupKit");module.exports=d({name:"reject",description:"\u{1F6AB} Reject a join request (by number)",usage:"reject <number>",admin:!0,botAdmin:!0,async run({sock:r,from:i,args:u,num:a,reply:t,prefix:c}){const s=u.map(e=>String(e).replace(/[^\d]/g,"")).filter(e=>e.length>=7);if(!s.length)return t(`\u274C Enter a number.
+
+Example: ${c}reject 255712345678`);const n=(await r.groupRequestParticipantsList(i)||[]).map(e=>e.jid||e.id).filter(e=>s.includes(a(e)));return n.length?(await r.groupRequestParticipantsUpdate(i,n,"reject"),t(`\u2705 Rejected: ${n.length}`)):t("\u274C Those numbers are not in the request list.")}});

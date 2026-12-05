@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"dare",category:"fun",aliases:["d"],description:"Get a random dare",usage:".dare",ownerOnly:!1,cooldown:5,async execute(e){const o=async t=>{await e.sock.sendMessage(e.from,{text:String(t)},{quoted:e.msg})},n=["Send a funny selfie to the group.","Type your next message with your eyes closed.",'Send a voice note saying "I am the funniest person here."',"Change your WhatsApp status to something funny.","Use only emojis for your next 3 messages.","Tell everyone your funniest joke.","Send a random GIF.","Compliment the person above you.","Write a sentence using only 5 words.","Send your best pickup line."],s=n[Math.floor(Math.random()*n.length)];return o(`\u{1F525} *DARE*
+
+\u{1F449} ${s}`)}};

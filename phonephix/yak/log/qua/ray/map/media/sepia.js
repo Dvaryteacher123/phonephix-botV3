@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.imageFx("sepia",e=>e.recomb([[.393,.769,.189],[.349,.686,.168],[.272,.534,.131]]),{aliases:["oldphoto"],description:"Sepia (old photo) filter"});

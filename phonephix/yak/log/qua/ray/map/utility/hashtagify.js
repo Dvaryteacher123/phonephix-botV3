@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"hashtagify",category:"utility",aliases:[],description:"Turn words into hashtags",usage:".hashtagify best coffee in town",emoji:"#\uFE0F\u20E3",ownerOnly:!1,cooldown:3,async execute(n){const{sock:r,from:a,msg:i,args:g}=n,t=e=>r.sendMessage(a,{text:String(e)},{quoted:i}),o=(g||[]).join(" ").trim();if(!o)return t("\u274C Usage: .hashtagify <words>");const s=o.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,"").split(/\s+/).filter(Boolean);if(!s.length)return t("\u274C No words found.");const c=["#"+s.join(""),...s.filter(e=>e.length>2).map(e=>"#"+e)];return t(`#\uFE0F\u20E3 *HASHTAGS*
+
+`+[...new Set(c)].join(" "))}};

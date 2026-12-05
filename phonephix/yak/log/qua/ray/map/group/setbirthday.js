@@ -1,0 +1,5 @@
+"use strict";const v=require("../../../../../../../utils/groupKit");module.exports=v({name:"setbirthday",emoji:"\u{1F388}",aliases:["mybirthday","setbday"],description:"\u{1F388} Save your birthday in this group (DD/MM)",usage:"setbirthday 25/12  |  setbirthday remove",cooldown:4,async run({store:b,senderPart:d,phoneOf:u,meJid:n,num:c,args:m,reply:t,prefix:y}){const s=d?u(d):c(n);if(!s)return t("\u274C Could not identify you \u{1F605}");const{gs:e,save:h}=await b();(!e.birthdays||typeof e.birthdays!="object")&&(e.birthdays={});const i=String(m[0]||"").toLowerCase();if(i==="remove"||i==="off")return delete e.birthdays[s],await h(),t("\u{1F5D1}\uFE0F Your birthday was removed.");const o=i.match(/^(\d{1,2})[\/\-.](\d{1,2})$/);if(!o)return t(`\u274C Use the format DD/MM \u{1F388}
+
+Example: ${y}setbirthday 25/12`);const r=Number(o[1]),a=Number(o[2]),f=[31,29,31,30,31,30,31,31,30,31,30,31];return a<1||a>12||r<1||r>f[a-1]?t("\u274C That date is not valid \u{1F4C5}"):(e.birthdays[s]={d:r,m:a,jid:n},await h(),t(`\u{1F388} Birthday saved: *${String(r).padStart(2,"0")}/${String(a).padStart(2,"0")}* \u{1F382}
+
+Use *${y}birthdays* to see everyone's.`))}});

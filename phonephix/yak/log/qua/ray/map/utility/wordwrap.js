@@ -1,0 +1,2 @@
+"use strict";const o=require("../../../../../../../utils/cmdKit");module.exports=o({name:"wordwrap",category:"utility",aliases:[],description:"Wrap text to a maximum line width",usage:"wordwrap <width 10-80> <text>",needsInput:!0,lines:!1,run:({args:n})=>{const e=parseInt(n[0],10),s=n.slice(1);if(!e||e<10||e>80||!s.length)throw new Error("Usage: .wordwrap <width 10-80> <text>");const r=[];let t="";for(const i of s)(t+" "+i).trim().length>e&&t?(r.push(t),t=i):t=(t+" "+i).trim();return t&&r.push(t),"```"+r.join(`
+`)+"```"}});

@@ -1,0 +1,1 @@
+"use strict";const t=require("../../../../../../../utils/groupKit");module.exports=t({name:"leave",aliases:["leavegc","exitgroup"],description:"\u{1F6AA} Make the bot leave the group (owner only)",owner:!0,meta:!1,async run({sock:e,from:a,send:o}){await o({text:"\u{1F44B} I am leaving now. Goodbye everyone!"}),await e.groupLeave(a)}});

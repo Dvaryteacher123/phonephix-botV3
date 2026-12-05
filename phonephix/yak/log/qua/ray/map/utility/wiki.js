@@ -1,0 +1,5 @@
+"use strict";const r=require("../../../../../../../utils/http");module.exports={name:"wiki",category:"utility",aliases:["wikipedia"],description:"Search Wikipedia (e.g. .wiki Kilimanjaro  or  .wiki sw Kilimanjaro)",usage:".wiki [lang] <topic>",emoji:"\u{1F4D6}",cooldown:5,async execute(e){const a=[...e.args||[]];let o="en";a.length>1&&/^[a-z]{2,3}$/.test(a[0])&&(o=a.shift());const n=a.join(" ").trim();if(!n)return e.reply(`\u274C Usage: ${e.prefix||"."}wiki Kilimanjaro`);const s=`https://${o}.wikipedia.org`;let c=n;try{const t=await r.get(`${s}/w/api.php?action=opensearch&limit=1&format=json&search=${encodeURIComponent(n)}`);t&&t[1]&&t[1][0]&&(c=t[1][0])}catch{}const i=await r.get(`${s}/api/rest_v1/page/summary/${encodeURIComponent(c)}`);if(!i||!i.extract)return e.reply("\u274C Nothing found.");const p=`\u{1F4D6} *${i.title}*
+
+${String(i.extract).slice(0,1200)}
+
+\u{1F517} ${i.content_urls?.mobile?.page||i.content_urls?.desktop?.page||""}`;if(i.thumbnail?.source)try{const t=await r.get(i.thumbnail.source,{responseType:"arraybuffer"});return await e.sock.sendMessage(e.from,{image:Buffer.from(t),caption:p},{quoted:e.msg})}catch{}return e.reply(p)}};

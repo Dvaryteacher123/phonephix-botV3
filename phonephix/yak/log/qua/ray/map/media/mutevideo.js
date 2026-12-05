@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.videoFx("mutevideo",{noAudio:!0},{aliases:["removeaudio","silentvideo"],description:"Remove the sound from a video"});

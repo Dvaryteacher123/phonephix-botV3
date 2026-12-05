@@ -1,0 +1,3 @@
+"use strict";const u=require("../../../../../../../utils/cmdKit");module.exports=u({name:"vigenere",category:"utility",aliases:[],description:"Encode/decode text with the Vigenere cipher",usage:"vigenere <encode|decode> <key> <text>",needsInput:!0,lines:!1,run:({args:t})=>{const o=String(t[0]||"").toLowerCase(),n=String(t[1]||"").replace(/[^a-z]/gi,"").toLowerCase(),r=t.slice(2).join(" ");if(!["encode","decode"].includes(o)||!n||!r)throw new Error("Usage: .vigenere <encode|decode> <key> <text>");let c=0;const d=Array.from(r).map(e=>{if(!/[a-z]/i.test(e))return e;const i=e===e.toLowerCase()?97:65,s=n.charCodeAt(c++%n.length)-97,a=(e.charCodeAt(0)-i+(o==="encode"?s:26-s))%26;return String.fromCharCode(i+a)}).join("");return`\u{1F510} *VIGENERE (${o})*
+
+${d}`}});

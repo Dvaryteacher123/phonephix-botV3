@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.videoFx("asgif",{noAudio:!0,gif:!0,limit:10},{aliases:["vid2gif","mp4togif"],description:"Send a video as a looping GIF"});

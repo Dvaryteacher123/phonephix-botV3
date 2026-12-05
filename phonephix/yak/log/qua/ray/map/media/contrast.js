@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("contrast",(s,r)=>{const t=e.num(r[0],1.4,.3,3);return s.linear(t,128*(1-t))},{aliases:[],description:"Change the contrast",usage:"contrast 1.4"});

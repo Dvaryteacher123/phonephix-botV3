@@ -1,0 +1,3 @@
+"use strict";const l=[[1e3,"M"],[900,"CM"],[500,"D"],[400,"CD"],[100,"C"],[90,"XC"],[50,"L"],[40,"XL"],[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];module.exports={name:"roman",category:"utility",aliases:["toroman"],description:"Convert a number to Roman numerals",usage:".roman <number 1-3999>",ownerOnly:!1,cooldown:3,async execute(r){const{sock:s,from:a,msg:m,args:u}=r,o=n=>s.sendMessage(a,{text:n},{quoted:m});let e=parseInt(u?.[0],10);if(!e||e<1||e>3999)return o("\u274C Usage: .roman <number 1-3999>");let t="";for(const[n,c]of l)for(;e>=n;)t+=c,e-=n;return o(`\u{1F3DB}\uFE0F *ROMAN NUMERAL*
+
+${t}`)}};

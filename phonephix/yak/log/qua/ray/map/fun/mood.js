@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"mood",category:"fun",aliases:[],description:"Get a random mood",usage:".mood",emoji:"\u{1F636}",ownerOnly:!1,cooldown:3,async execute(o){const{sock:t,from:n,msg:s,args:a}=o,r=d=>t.sendMessage(n,{text:String(d)},{quoted:s}),c=(a||[]).join(" ").trim(),e=["\u{1F604} Happy","\u{1F60E} Chill","\u{1F971} Sleepy","\u{1F525} Pumped","\u{1F914} Thoughtful","\u{1F60C} Peaceful","\u{1F973} Party mode","\u{1F624} Focused","\u{1F92A} Crazy","\u{1F634} Needs a nap","\u{1F4AA} Unstoppable","\u{1F970} Loved"];return r(`\u{1F636} *MOOD OF THE MOMENT*
+
+`+e[Math.floor(Math.random()*e.length)])}};

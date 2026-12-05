@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("cool",o=>o.recomb([[.85,0,0],[0,1,0],[0,0,1.15]]),{aliases:["coolfilter"],description:"Cool color filter"});

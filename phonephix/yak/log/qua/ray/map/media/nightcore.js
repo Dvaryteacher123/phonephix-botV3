@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.audioFx("nightcore","aresample=44100,asetrate=44100*1.25,aresample=44100",{aliases:["nc"],description:"Nightcore (faster + higher)"});

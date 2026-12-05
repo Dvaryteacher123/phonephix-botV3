@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/groupKit");module.exports=i({name:"unlockinfo",aliases:["unlockedit","unlockgc"],description:"\u{1F513} Let all members edit group info",admin:!0,botAdmin:!0,async run({sock:e,from:n,reply:t}){return await e.groupSettingUpdate(n,"unlocked"),t("\u{1F513} *All members* can edit group info now.")}});

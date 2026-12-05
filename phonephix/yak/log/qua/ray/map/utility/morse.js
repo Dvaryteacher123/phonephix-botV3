@@ -1,0 +1,5 @@
+"use strict";const r={a:".-",b:"-...",c:"-.-.",d:"-..",e:".",f:"..-.",g:"--.",h:"....",i:"..",j:".---",k:"-.-",l:".-..",m:"--",n:"-.",o:"---",p:".--.",q:"--.-",r:".-.",s:"...",t:"-",u:"..-",v:"...-",w:".--",x:"-..-",y:"-.--",z:"--..",0:"-----",1:".----",2:"..---",3:"...--",4:"....-",5:".....",6:"-....",7:"--...",8:"---..",9:"----."," ":"/"},l=Object.fromEntries(Object.entries(r).map(([t,s])=>[s,t]));module.exports={name:"morse",category:"utility",aliases:[],description:'Encode/decode Morse code. Prefix with "decode " to decode.',usage:".morse <text> | .morse decode <code>",ownerOnly:!1,cooldown:3,async execute(t){const{sock:s,from:d,msg:i,args:e}=t,n=o=>s.sendMessage(d,{text:o},{quoted:i});if(!e||!e.length)return n("\u274C Usage: .morse <text>  or  .morse decode <code>");if(e[0].toLowerCase()==="decode"){const m=e.slice(1).join(" ").split(" ").map(c=>l[c]??c).join("");return n(`\u{1F4E1} *DECODED*
+
+${m||"(nothing)"}`)}const a=e.join(" ").toLowerCase().split("").map(o=>r[o]??o).join(" ");return n(`\u{1F4E1} *MORSE CODE*
+
+${a}`)}};

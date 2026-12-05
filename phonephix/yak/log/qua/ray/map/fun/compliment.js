@@ -1,0 +1,3 @@
+"use strict";const o=["You light up every room you walk into! \u2728","Your hard work never goes unnoticed. \u{1F4AA}","You have the best laugh! \u{1F604}","You make the world a better place just by being in it. \u{1F30D}","Your creativity knows no bounds. \u{1F3A8}","You are stronger than you think. \u{1F981}"];module.exports={name:"compliment",category:"fun",aliases:[],description:"Get a random compliment",usage:".compliment [@user]",ownerOnly:!1,cooldown:3,async execute(t){const{sock:n,from:r,msg:s,args:a}=t,u=i=>n.sendMessage(r,{text:i},{quoted:s}),e=(a||[]).join(" ").trim(),c=o[Math.floor(Math.random()*o.length)];return u(`\u{1F496} *COMPLIMENT*${e?` for ${e}`:""}
+
+${c}`)}};

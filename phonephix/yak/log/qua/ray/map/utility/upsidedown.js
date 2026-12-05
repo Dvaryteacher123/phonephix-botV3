@@ -1,0 +1,3 @@
+"use strict";const i=require("../../../../../../../utils/cmdKit");module.exports=i({name:"upsidedown",category:"utility",aliases:[],description:"Flip text upside down",usage:"upsidedown <text>",needsInput:!0,lines:!1,run:({text:n})=>{const o="abcdefghijklmnopqrstuvwxyz",r=Array.from("\u0250q\u0254p\u01DD\u025F\u0253\u0265\u1D09\u027E\u029El\u026Fuodb\u0279s\u0287n\u028C\u028Dx\u028Ez"),s={"?":"\xBF","!":"\xA1",".":"\u02D9",",":"'","(":")",")":"(","[":"]","]":"[","<":">",">":"<",_:"\u203E","&":"\u214B",1:"\u0196",2:"\u1105",3:"\u0190",4:"\u3123",5:"\u03DB",6:"9",7:"\u3125",8:"8",9:"6",0:"0"};return`\u{1F643} *UPSIDE DOWN*
+
+`+Array.from(n.toLowerCase()).map(e=>{const t=o.indexOf(e);return t>=0?r[t]:s[e]||e}).reverse().join("")}});

@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.defineMedia({name:"toimg",aliases:["stickertoimg","unsticker"],description:"Convert a sticker into an image",usage:"toimg",input:"sticker",run:async({buffer:e})=>({image:await require("sharp")(e).png().toBuffer()})});

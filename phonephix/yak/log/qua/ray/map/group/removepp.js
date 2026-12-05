@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/groupKit");module.exports=i({name:"removepp",aliases:["delppgc","removegcpp"],description:"\u{1F5D1}\uFE0F Remove the group picture",admin:!0,botAdmin:!0,async run({sock:e,from:r,reply:t}){return await e.removeProfilePicture(r),t("\u2705 *Group picture removed.*")}});

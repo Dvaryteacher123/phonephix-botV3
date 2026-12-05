@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.audioFx("audiospeed",a=>e.atempoChain(e.num(a[0],1.25,.25,4)),{aliases:["atempo"],description:"Change audio speed (0.25 - 4)",usage:"audiospeed 1.5"});

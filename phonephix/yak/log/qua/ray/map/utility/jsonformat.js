@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/cmdKit");module.exports=e({name:"jsonformat",category:"utility",aliases:[],description:"Pretty-print JSON",usage:"jsonformat <json>",needsInput:!0,lines:!0,run:({text:t})=>{let r;try{r=JSON.parse(t)}catch{throw new Error("Invalid JSON")}return"```"+JSON.stringify(r,null,2)+"```"}});

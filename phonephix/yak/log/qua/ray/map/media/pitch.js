@@ -1,0 +1,1 @@
+"use strict";const t=require("../../../../../../../utils/mediaKit");module.exports=t.audioFx("pitch",i=>{const s=t.num(i[0],4,-12,12),e=Math.pow(2,s/12);return`aresample=44100,asetrate=44100*${e.toFixed(5)},aresample=44100,${t.atempoChain(1/e)}`},{aliases:["pitchshift"],description:"Shift pitch by semitones (-12 to 12)",usage:"pitch 4"});

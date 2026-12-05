@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.videoFx("trimvideo",t=>({pre:["-ss",String(i.num(t[0],0,0,36e3))],limit:i.num(t[1],15,1,120)}),{aliases:["cutvideo","vtrim"],description:"Cut a part of a video (start seconds, length seconds)",usage:"trimvideo 5 15"});

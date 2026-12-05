@@ -1,0 +1,3 @@
+"use strict";const o=require("../../../../../../../utils/groupKit");module.exports=o({name:"approve",description:"\u2705 Approve a join request (by number)",usage:"approve <number>",admin:!0,botAdmin:!0,async run({sock:r,from:i,args:p,num:s,reply:n,prefix:u}){const a=p.map(e=>String(e).replace(/[^\d]/g,"")).filter(e=>e.length>=7);if(!a.length)return n(`\u274C Enter a number.
+
+Example: ${u}approve 255712345678`);const t=(await r.groupRequestParticipantsList(i)||[]).map(e=>e.jid||e.id).filter(e=>a.includes(s(e)));return t.length?(await r.groupRequestParticipantsUpdate(i,t,"approve"),n(`\u2705 Approved: ${t.length}`)):n("\u274C Those numbers are not in the request list.")}});

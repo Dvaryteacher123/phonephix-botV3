@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("brighten",(i,t)=>i.modulate({brightness:e.num(t[0],1.4,1,3)}),{aliases:["lighten"],description:"Make an image brighter",usage:"brighten 1.4"});

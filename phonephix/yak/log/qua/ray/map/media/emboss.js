@@ -1,0 +1,1 @@
+"use strict";const s=require("../../../../../../../utils/mediaKit");module.exports=s.imageFx("emboss",e=>e.greyscale().convolve({width:3,height:3,kernel:[-2,-1,0,-1,1,1,0,1,2],offset:128}),{aliases:[],description:"Emboss effect"});

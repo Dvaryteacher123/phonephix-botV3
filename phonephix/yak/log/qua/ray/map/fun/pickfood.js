@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"pickfood",category:"fun",aliases:[],description:"Decide what to eat (or give your own options)",usage:".pickfood [a, b, c]",emoji:"\u{1F37D}\uFE0F",ownerOnly:!1,cooldown:3,async execute(o){const{sock:i,from:n,msg:s,args:r}=o,c=a=>i.sendMessage(n,{text:String(a)},{quoted:s}),t=(r||[]).join(" ").trim().split(/[,|]/).map(a=>a.trim()).filter(Boolean),l=["Pilau","Wali maharage","Ugali na nyama","Chipsi mayai","Mishkaki","Biriani","Makange","Samaki wa kupaka","Mandazi na chai","Pizza","Burger","Chapati na maharage"],e=t.length>=2?t:l;return c(`\u{1F37D}\uFE0F *WHAT TO EAT?*
+
+\u{1F449} *`+e[Math.floor(Math.random()*e.length)]+"*")}};

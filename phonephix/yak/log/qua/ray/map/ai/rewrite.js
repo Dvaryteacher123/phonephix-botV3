@@ -1,0 +1,3 @@
+"use strict";const{makeAiCommand:t}=require("../../../../../../../utils/aiKit");module.exports=t({name:"rewrite",aliases:["rephrase","paraphrase"],title:"Rewrite",emoji:"\u270D\uFE0F",description:"Rewrite a text so it sounds clearer and better.",usage:"rewrite <text>",example:"rewrite me want to ask for job",system:"You rewrite text to be clearer, natural and well written while keeping the meaning. Return only the rewritten text. Reply in the same language the user writes in. Keep it clear and concise (under 1500 characters unless more is needed). Use plain text with light WhatsApp formatting (*bold*), no markdown headings.",build:e=>e?`Rewrite this:
+
+{t}`.replace("{t}",e):""});

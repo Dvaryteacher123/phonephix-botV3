@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"randomdate",category:"fun",aliases:[],description:"Generate a random date between two years",usage:".randomdate <startYear> <endYear>",ownerOnly:!1,cooldown:5,async execute(a){const r=l=>a.sock.sendMessage(a.from,{text:String(l)},{quoted:a.msg}),t=parseInt(a.args?.[0],10)||2e3,e=parseInt(a.args?.[1],10)||new Date().getFullYear(),n=Math.min(t,e),o=Math.max(t,e),s=n+Math.floor(Math.random()*(o-n+1)),d=1+Math.floor(Math.random()*12),c=1+Math.floor(Math.random()*28),m=`${s}-${String(d).padStart(2,"0")}-${String(c).padStart(2,"0")}`;return r(`\u{1F3B2} *RANDOM DATE*
+
+${m}`)}};

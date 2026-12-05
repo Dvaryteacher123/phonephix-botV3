@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.audioFx("loud",i=>`volume=${e.num(i[0],2,.2,4)},alimiter=limit=0.95`,{aliases:["setvol","volume"],description:"Change the volume (0.2 - 4)",usage:"loud 2"});

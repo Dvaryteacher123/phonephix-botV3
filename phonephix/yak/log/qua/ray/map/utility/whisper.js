@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"whisper",category:"utility",aliases:[],description:"Whisper your text softly in lowercase",usage:".whisper <text>",ownerOnly:!1,cooldown:3,async execute(t){const{sock:o,from:r,msg:n,args:i}=t,e=a=>o.sendMessage(r,{text:a},{quoted:n}),s=(i||[]).join(" ");return e(s?`\u{1F92B} _${s.toLowerCase()}..._`:"\u274C Usage: .whisper <text>")}};

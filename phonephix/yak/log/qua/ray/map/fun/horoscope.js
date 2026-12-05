@@ -1,0 +1,5 @@
+"use strict";const e={aries:"A bold move pays off today. Trust your instincts.",taurus:"Patience brings a reward you've been waiting for.",gemini:"A conversation today changes your perspective.",cancer:"Focus on home and family \u2014 good news is coming.",leo:"Your confidence shines; others will notice.",virgo:"Small details matter more than usual today.",libra:"Balance is key \u2014 don't overcommit yourself.",scorpio:"A hidden truth comes to light.",sagittarius:"Adventure calls; say yes to something new.",capricorn:"Hard work today sets up tomorrow's success.",aquarius:"An unexpected idea leads to a breakthrough.",pisces:"Trust your intuition on an important decision."};module.exports={name:"horoscope",category:"fun",aliases:["zodiac"],description:"Get your daily horoscope",usage:".horoscope <sign>",ownerOnly:!1,cooldown:3,async execute(n){const{sock:t,from:r,msg:a,args:i}=n,s=c=>t.sendMessage(r,{text:c},{quoted:a}),o=(i?.[0]||"").toLowerCase();return e[o]?s(`\u{1F52E} *HOROSCOPE \u2014 ${o.toUpperCase()}*
+
+${e[o]}`):s(`\u274C Usage: .horoscope <sign>
+
+Signs: ${Object.keys(e).join(", ")}`)}};

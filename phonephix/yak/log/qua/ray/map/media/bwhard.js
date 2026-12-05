@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("bwhard",(r,s)=>r.greyscale().threshold(Math.round(e.num(s[0],128,1,254))),{aliases:["threshold"],description:"Pure black & white (threshold)",usage:"bwhard 128"});

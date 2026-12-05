@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"iqtest",category:"fun",aliases:["iq"],description:"Fun random IQ score generator (just for laughs)",usage:".iqtest",ownerOnly:!1,cooldown:3,async execute(e){const{sock:t,from:s,msg:o}=e,n=a=>t.sendMessage(s,{text:a},{quoted:o}),r=85+Math.floor(Math.random()*60);return n(`\u{1F9E0} Your fun IQ score: ${r} (just for entertainment!)`)}};

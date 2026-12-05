@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.imageFx("edges",e=>e.greyscale().convolve({width:3,height:3,kernel:[-1,-1,-1,-1,8,-1,-1,-1,-1]}).normalise(),{aliases:["outline"],description:"Edge detection (outline)"});

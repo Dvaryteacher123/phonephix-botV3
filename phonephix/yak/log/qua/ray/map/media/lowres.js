@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.videoFx("lowres",{vf:"scale=-2:320",crf:32},{aliases:["vidsmall","tiny"],description:"Shrink a video to 320p (small file)"});

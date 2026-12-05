@@ -1,0 +1,1 @@
+"use strict";const t=require("../../../../../../../utils/groupKit");module.exports=t({name:"randomadmin",aliases:["randadmin"],description:"\u{1F451} Pick a random admin",async run({admins:n,partId:r,pick:a,num:d,reply:e}){if(!n.length)return e("\u274C No admins.");const i=r(a(n));return e(`\u{1F451} Selected admin: @${d(i)}`,[i])}});

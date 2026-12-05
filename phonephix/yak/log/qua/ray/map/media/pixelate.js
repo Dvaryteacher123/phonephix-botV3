@@ -1,0 +1,1 @@
+"use strict";const s=require("../../../../../../../utils/mediaKit");module.exports=s.imageFx("pixelate",async(i,a,e,n)=>{const t=e.width||512,r=e.height||512,o=s.num(a[0],16,4,64),c=await i.resize(Math.max(8,Math.round(t/o))).toBuffer();return n(c).resize(t,r,{kernel:"nearest"})},{aliases:["pixel","mosaic"],description:"Pixelate an image",usage:"pixelate 16"});

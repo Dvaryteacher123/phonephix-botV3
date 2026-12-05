@@ -1,0 +1,3 @@
+"use strict";const e=["Honey never spoils \u2014 archaeologists have found 3000-year-old honey that's still edible.","Octopuses have three hearts and blue blood.","Bananas are berries, but strawberries aren't.","A day on Venus is longer than a year on Venus.","Sharks existed before trees.","The Eiffel Tower can grow taller in summer due to heat expansion.",'A group of flamingos is called a "flamboyance".',"Wombat poop is cube-shaped."];module.exports={name:"fact",category:"fun",aliases:["didyouknow"],description:"Get a random fun fact",usage:".fact",ownerOnly:!1,cooldown:3,async execute(a){const{sock:o,from:s,msg:n}=a,t=l=>o.sendMessage(s,{text:l},{quoted:n}),r=e[Math.floor(Math.random()*e.length)];return t(`\u{1F9E0} *DID YOU KNOW?*
+
+${r}`)}};

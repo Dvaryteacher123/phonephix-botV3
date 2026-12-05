@@ -1,0 +1,3 @@
+"use strict";const w=require("../../../../../../../utils/groupKit");module.exports=w({name:"addbadword",aliases:["addbad"],description:"\u2795 Add banned words for this group",usage:"addbadword <word1> <word2>",emoji:"\u2795",admin:!0,async run({args:t,reply:o,store:n,prefix:e}){const r=t.map(a=>a.toLowerCase().trim()).filter(a=>a.length>=2);if(!r.length)return o(`\u274C Usage: ${e}addbadword word1 word2`);const{gs:d,save:s}=await n();return d.badwords=[...new Set([...d.badwords||[],...r])].slice(0,200),await s(),o(`\u2705 Added ${r.length} word(s). Total: ${d.badwords.length}`+(d.antibadword?"":`
+
+Turn the filter on: ${e}antibadword on`))}});

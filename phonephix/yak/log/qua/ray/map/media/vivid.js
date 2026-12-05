@@ -1,0 +1,1 @@
+"use strict";const t=require("../../../../../../../utils/mediaKit");module.exports=t.imageFx("vivid",(i,s)=>i.modulate({saturation:t.num(s[0],1.8,1,4)}),{aliases:["saturate"],description:"Boost the colors",usage:"vivid 1.8"});

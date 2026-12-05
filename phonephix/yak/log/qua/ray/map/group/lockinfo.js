@@ -1,0 +1,1 @@
+"use strict";const t=require("../../../../../../../utils/groupKit");module.exports=t({name:"lockinfo",aliases:["lockedit","lockgc"],description:"\u{1F512} Only admins can edit the group name/picture/description",admin:!0,botAdmin:!0,async run({sock:e,from:n,reply:i}){return await e.groupSettingUpdate(n,"locked"),i("\u{1F512} Only *admins* can edit group info now.")}});

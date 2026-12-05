@@ -1,0 +1,3 @@
+"use strict";const r=require("../../../../../../../utils/groupKit");module.exports=r({name:"join",aliases:["joingroup","joingc"],description:"\u{1F517} Make the bot join a group via link (owner only)",usage:"join <link>",owner:!0,groupOnly:!1,meta:!1,cooldown:5,async run({sock:e,raw:t,reply:n,prefix:a}){const o=t.match(/chat\.whatsapp\.com\/([A-Za-z0-9]{10,})/);if(!o)return n(`\u274C Provide a group link.
+
+Example: ${a}join https://chat.whatsapp.com/xxxxxxxx`);const i=await e.groupAcceptInvite(o[1]);return n(i?"\u2705 Joined the group.":"\u2705 Join request sent (the group needs admin approval).")}});

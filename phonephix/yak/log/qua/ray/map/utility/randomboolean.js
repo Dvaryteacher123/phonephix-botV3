@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"yesorno",category:"fun",aliases:["randomyn"],description:"Get a random yes or no answer",usage:".yesorno",ownerOnly:!1,cooldown:3,async execute(e){const{sock:o,from:s,msg:n}=e;return(r=>o.sendMessage(s,{text:r},{quoted:n}))(Math.random()<.5?"\u2705 Yes":"\u274C No")}};

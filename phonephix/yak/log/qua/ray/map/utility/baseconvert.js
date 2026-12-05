@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"baseconvert",category:"utility",aliases:["numbase"],description:"Convert a number between bases (2, 8, 10, 16)",usage:".baseconvert <number> <fromBase> <toBase>",ownerOnly:!1,cooldown:5,async execute(e){const s=i=>e.sock.sendMessage(e.from,{text:String(i)},{quoted:e.msg}),[n,o,u]=e.args||[],r=parseInt(o,10),a=parseInt(u,10);if(!n||![2,8,10,16].includes(r)||![2,8,10,16].includes(a))return s(`\u274C Usage: ${e.prefix||"."}baseconvert <number> <fromBase 2/8/10/16> <toBase 2/8/10/16>`);const t=parseInt(n,r);return Number.isNaN(t)?s("\u274C Invalid number for that base."):s(`\u{1F522} *BASE CONVERT*
+
+${n} (base ${r}) \u2192 ${t.toString(a).toUpperCase()} (base ${a})`)}};

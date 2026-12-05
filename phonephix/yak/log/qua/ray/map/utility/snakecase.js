@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"snakecase",category:"utility",aliases:[],description:"Convert text to snake_case",usage:".snakecase <text>",ownerOnly:!1,cooldown:3,async execute(t){const{sock:a,from:n,msg:o,args:r}=t,e=c=>a.sendMessage(n,{text:c},{quoted:o}),s=(r||[]).join(" ");return e(s?s.toLowerCase().trim().replace(/\s+/g,"_"):"\u274C Usage: .snakecase <text>")}};

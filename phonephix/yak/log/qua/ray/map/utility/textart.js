@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"bigtext",category:"utility",aliases:["spaced"],description:"Spread out text with spaces for emphasis",usage:".bigtext <text>",ownerOnly:!1,cooldown:3,async execute(s){const{sock:o,from:a,msg:i,args:r}=s,e=n=>o.sendMessage(a,{text:n},{quoted:i}),t=(r||[]).join(" ");return e(t?t.toUpperCase().split("").join(" "):"\u274C Usage: .bigtext <text>")}};

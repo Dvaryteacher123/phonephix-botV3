@@ -1,0 +1,1 @@
+"use strict";const t=new Map,r=e=>String(e||"").split(":")[0].split("@")[0].replace(/[^\d]/g,"");function s(e){try{const n=String(e?.pushName||"").trim();if(!n)return;const i=r(e.key?.participant||e.key?.remoteJid);if(!i)return;t.size>2e4&&t.delete(t.keys().next().value),t.set(i,n)}catch{}}function c(e){return t.get(r(e))||""}module.exports={remember:s,get:c};

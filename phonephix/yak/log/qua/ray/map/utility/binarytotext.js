@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"binarytotext",category:"utility",aliases:["bin2text"],description:"Convert binary code back into readable text",usage:".binarytotext <binary>",ownerOnly:!1,cooldown:5,async execute(t){const n=e=>t.sock.sendMessage(t.from,{text:String(e)},{quoted:t.msg}),r=String(t.args?.join(" ")||"").trim();if(!r)return n(`\u274C Usage: ${t.prefix||"."}binarytotext <binary>`);try{const e=r.split(/\s+/).map(a=>String.fromCharCode(parseInt(a,2))).join("");if(/[\uFFFD]|NaN/.test(e))throw new Error("invalid");return n(`\u{1F524} *BINARY \u2192 TEXT*
+
+${e}`)}catch{return n("\u274C Invalid binary input. Separate each byte with a space, e.g. 01001000 01101001")}}};

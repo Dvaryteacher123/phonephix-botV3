@@ -1,0 +1,1 @@
+"use strict";module.exports={name:"shout",category:"utility",aliases:["yell"],description:"SHOUT your text in caps with emphasis",usage:".shout <text>",ownerOnly:!1,cooldown:3,async execute(s){const{sock:o,from:n,msg:r,args:a}=s,e=c=>o.sendMessage(n,{text:c},{quoted:r}),t=(a||[]).join(" ");return e(t?`\u{1F4E2} ${t.toUpperCase()}!!!`:"\u274C Usage: .shout <text>")}};

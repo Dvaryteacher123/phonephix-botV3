@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("darken",(a,i)=>a.modulate({brightness:e.num(i[0],.6,.1,1)}),{aliases:["dim"],description:"Make an image darker",usage:"darken 0.6"});

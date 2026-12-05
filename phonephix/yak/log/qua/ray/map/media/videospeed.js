@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.videoFx("videospeed",i=>{const s=e.num(i[0],1.5,.25,4);return{vf:`setpts=${(1/s).toFixed(4)}*PTS`,af:e.atempoChain(s)}},{aliases:["vspeed"],description:"Change video speed (0.25 - 4)",usage:"videospeed 1.5"});

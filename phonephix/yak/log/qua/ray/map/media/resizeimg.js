@@ -1,0 +1,1 @@
+"use strict";const i=require("../../../../../../../utils/mediaKit");module.exports=i.imageFx("resizeimg",(s,e)=>s.resize(Math.round(i.num(e[0],512,16,4e3)),e[1]?Math.round(i.num(e[1],512,16,4e3)):null),{aliases:["imgresize"],description:"Resize an image (width, optional height)",usage:"resizeimg 512"});

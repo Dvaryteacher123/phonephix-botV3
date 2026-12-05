@@ -1,0 +1,3 @@
+"use strict";const s=require("../../../../../../../utils/cmdKit");module.exports=s({name:"weekday",category:"utility",aliases:[],description:"Find the day of the week for a date",usage:"weekday <YYYY-MM-DD>",needsInput:!0,lines:!1,run:({args:a})=>{const e=new Date(String(a[0]||"")+"T00:00:00Z");if(Number.isNaN(e.getTime()))throw new Error("Usage: .weekday <YYYY-MM-DD>");const t=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],n=["Jumapili","Jumatatu","Jumanne","Jumatano","Alhamisi","Ijumaa","Jumamosi"];return`\u{1F4C5} *WEEKDAY*
+
+${a[0]} was a ${t[e.getUTCDay()]} (${n[e.getUTCDay()]})`}});

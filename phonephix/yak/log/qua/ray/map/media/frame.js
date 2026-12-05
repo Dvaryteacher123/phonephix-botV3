@@ -1,0 +1,1 @@
+"use strict";const f=require("../../../../../../../utils/mediaKit");module.exports=f.imageFx("frame",(t,r)=>{const e=Math.round(f.num(r[0],30,5,200));return t.extend({top:e,bottom:e,left:e,right:e,background:r[1]||"#ffffff"})},{aliases:["border"],description:"Add a border around an image",usage:"frame 30 #ffffff"});

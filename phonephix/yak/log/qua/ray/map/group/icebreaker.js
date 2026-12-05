@@ -1,0 +1,5 @@
+"use strict";const i=require("../../../../../../../utils/groupKit"),s=["If you could travel anywhere tomorrow, where would you go? \u2708\uFE0F","What is your favourite food of all time? \u{1F355}","What song have you had on repeat lately? \u{1F3A7}","What is the best advice you ever received? \u{1F4A1}","If you won the lottery today, what is the first thing you would buy? \u{1F4B0}","What is one skill you would love to learn? \u{1F393}","Morning person or night owl? \u{1F305}\u{1F319}","What is your all-time favourite movie or series? \u{1F3AC}","What is the funniest thing that happened to you this week? \u{1F602}","If you had a superpower for one day, what would it be? \u{1F9B8}","Which app do you use the most? \u{1F4F1}","What is your dream job? \u{1F4BC}"];module.exports=i({name:"icebreaker",emoji:"\u{1F9CA}",aliases:["ice","conversation","starter"],description:"\u{1F9CA} Get a fun question to start a conversation",cooldown:5,async run({pool:t,pick:e,num:r,reply:a}){const o=e(t),n=o?`
+
+\u{1F449} First to answer: @${r(o)}`:"";return a(`\u{1F9CA} *ICEBREAKER*
+
+${e(s)}${n}`,o?[o]:[])}});

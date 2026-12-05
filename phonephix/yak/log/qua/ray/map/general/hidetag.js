@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"hidetag",category:"group",aliases:["notify","silenttag"],description:"Mention all members without displaying their names",usage:".hidetag [message]",ownerOnly:!1,cooldown:5,async execute(e){const a=async s=>{await e.sock.sendMessage(e.from,{text:String(s)},{quoted:e.msg})};try{if(!e.isGroup)return a("\u274C This command can only be used in groups.");const n=((await e.sock.groupMetadata(e.from))?.participants||[]).map(o=>o?.id).filter(Boolean);if(!n.length)return a("\u274C No members found.");const t=e.args?.length?e.args.join(" "):"\u{1F4E2} Attention everyone!";await e.sock.sendMessage(e.from,{text:t,mentions:n},{quoted:e.msg})}catch(s){return console.error("[HIDETAG ERROR]",s),a(`\u274C Failed to mention members.
+
+${s.message}`)}}};

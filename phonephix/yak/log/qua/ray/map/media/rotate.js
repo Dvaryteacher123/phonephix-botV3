@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../utils/mediaKit");module.exports=e.imageFx("rotate",(t,a)=>t.rotate(e.num(a[0],90,-360,360),{background:"#000000"}),{aliases:["turn"],description:"Rotate an image by degrees",usage:"rotate 90"});

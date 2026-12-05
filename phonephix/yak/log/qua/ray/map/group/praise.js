@@ -1,0 +1,3 @@
+"use strict";const i=require("../../../../../../../utils/groupKit"),u=["is an absolute legend! \u{1F3C6}","brings great energy to this group! \u26A1","is one of the kindest people here! \u{1F496}","is smarter than they let on! \u{1F9E0}","always makes the chat better! \u{1F308}","deserves a medal today! \u{1F947}","is a true MVP! \u{1F31F}","has the best vibes! \u2728"];module.exports=i({name:"praise",emoji:"\u{1F31F}",aliases:["applaud","hype"],description:"\u{1F31F} Praise a member (mention, reply, or random)",usage:"praise [@user]",cooldown:3,async run({resolveTarget:a,pool:o,pick:s,num:n,reply:t}){const r=a({allowNumber:!1}),e=r?r.jid:s(o);return e?t(`\u{1F31F} *PRAISE*
+
+@${n(e)} ${s(u)}`,[e]):t("\u274C Nobody to praise \u{1F605}")}});

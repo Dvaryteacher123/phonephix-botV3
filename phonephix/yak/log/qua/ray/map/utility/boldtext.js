@@ -1,0 +1,3 @@
+"use strict";module.exports={name:"boldtext",category:"utility",aliases:[],description:"Turn text into bold unicode letters",usage:".boldtext hello",emoji:"\u{1F171}\uFE0F",ownerOnly:!1,cooldown:3,async execute(r){const{sock:i,from:s,msg:c,args:u}=r,o=e=>i.sendMessage(s,{text:String(e)},{quoted:c}),n=(u||[]).join(" ").trim();if(!n)return o("\u274C Usage: .boldtext <text>");const d=[...n].map(e=>{const t=e.codePointAt(0);return t>=65&&t<=90?String.fromCodePoint(119808+t-65):t>=97&&t<=122?String.fromCodePoint(119834+t-97):t>=48&&t<=57?String.fromCodePoint(120782+t-48):e}).join("");return o(`\u{1F171}\uFE0F *BOLD TEXT*
+
+`+d)}};

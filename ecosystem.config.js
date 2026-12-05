@@ -1,0 +1,1 @@
+module.exports={apps:[{name:"phonephix-bot",script:"server.js",instances:1,exec_mode:"fork",autorestart:!0,restart_delay:2e3,max_restarts:1e3,min_uptime:"20s",kill_timeout:15e3,env:{NODE_ENV:"production"}}]};
